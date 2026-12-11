@@ -1,0 +1,14 @@
+data/raw/
+*.jpg
+*.jpeg
+*.png
+models/*.keras
+models/*.tflite
+models/savedmodel/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
+!reports/figures/*.png
