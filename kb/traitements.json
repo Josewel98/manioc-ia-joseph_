@@ -1,0 +1,113 @@
+{
+  "CBB": {
+    "nom": "Bactériose vasculaire du manioc (Cassava Bacterial Blight)",
+    "agent": "Bactérie Xanthomonas phaseoli pv. manihotis",
+    "curable": false,
+    "actions_immediates": [
+      "Couper et brûler les tiges et feuilles présentant des taches angulaires humides ou du flétrissement.",
+      "Désinfecter systématiquement les outils de coupe (machettes, sécateurs) entre chaque plant.",
+      "Éviter de travailler ou circuler dans la parcelle lorsque le feuillage est mouillé."
+    ],
+    "prevention": [
+      "Planter exclusivement des boutures saines issues de parcelles indemnes.",
+      "Pratiquer une rotation des cultures (maïs, légumineuses) pendant 1 à 2 ans.",
+      "Détruire ou enfouir tous les résidus de récolte."
+    ],
+    "a_eviter": [
+      "Prélever des boutures sur des tiges montrant des taches ou des exsudats gommeux."
+    ],
+    "contact": "Agent de vulgarisation agricole de votre district",
+    "sources": [
+      "IITA — Guide de lutte contre les maladies du manioc",
+      "CABI PlantwisePlus Knowledge Bank — Cassava bacterial blight"
+    ]
+  },
+  "CBSD": {
+    "nom": "Striure brune du manioc (Cassava Brown Streak Disease)",
+    "agent": "Virus (Ipomovirus) transmis par l'aleurode Bemisia tabaci et les boutures infectées",
+    "curable": false,
+    "actions_immediates": [
+      "Arracher et brûler les plants symptomatiques dès leur détection.",
+      "Inspecter les racines tubéreuses à la récolte (présence fréquente de nécroses sèches brunes).",
+      "Ne conserver aucune tige de ces plants pour la campagne suivante."
+    ],
+    "prevention": [
+      "Utiliser des variétés certifiées tolérantes ou résistantes recommandées localement.",
+      "S'approvisionner auprès de pépinières ou centres semenciers agréés."
+    ],
+    "a_eviter": [
+      "Échanger des boutures provenant d'une zone touchée par la striure brune.",
+      "Retarder la récolte sur une parcelle infectée."
+    ],
+    "contact": "Agent de vulgarisation agricole de votre district",
+    "sources": [
+      "IITA — Cassava Brown Streak Disease Field Guide",
+      "FAO — Produire plus avec moins : le manioc"
+    ]
+  },
+  "CGM": {
+    "nom": "Acarien vert du manioc (Cassava Green Mite)",
+    "agent": "Acarien ravageur Mononychellus tanajoa",
+    "curable": true,
+    "actions_immediates": [
+      "Maintenir une bonne vigueur hydrique et nutritionnelle du plant (binage et désherbage).",
+      "Préserver la biodiversité en bordure de champ pour favoriser les acariens prédateurs naturels.",
+      "En cas de foyer très localisé, couper et détruire les extrémités apicales fortement infestées."
+    ],
+    "prevention": [
+      "Planter tôt en début de saison des pluies pour que les plants soient robustes avant la saison sèche.",
+      "Utiliser des variétés à apex pubescent (feuilles terminales velues)."
+    ],
+    "a_eviter": [
+      "Planter tardivement en fin de saison des pluies.",
+      "Détruire la faune auxiliaire par des traitements chimiques non homologués."
+    ],
+    "contact": "Agent de vulgarisation agricole de votre district",
+    "sources": [
+      "IITA — Biological Control of Cassava Green Mite",
+      "CABI PlantwisePlus Knowledge Bank — Mononychellus tanajoa"
+    ]
+  },
+  "CMD": {
+    "nom": "Mosaïque africaine du manioc (Cassava Mosaic Disease)",
+    "agent": "Virus (Bégomovirus) transmis par l'aleurode Bemisia tabaci et les boutures infectées",
+    "curable": false,
+    "actions_immediates": [
+      "Arracher et brûler immédiatement les plants atteints dès les premiers symptômes (épuration).",
+      "Ne jamais prélever de boutures sur ce plant."
+    ],
+    "prevention": [
+      "Planter des boutures issues de plants sains.",
+      "Utiliser des variétés tolérantes recommandées localement.",
+      "Surveiller le champ chaque semaine pendant les 3 premiers mois."
+    ],
+    "a_eviter": [
+      "Échanger des boutures avec des champs infectés."
+    ],
+    "contact": "Agent de vulgarisation agricole de votre district",
+    "sources": [
+      "IITA — Fiches techniques manioc",
+      "FAO — Guide de lutte intégrée contre les ravageurs et maladies du manioc"
+    ]
+  },
+  "Saine": {
+    "nom": "Feuille de manioc saine",
+    "agent": "Aucun symptôme de maladie détecté",
+    "curable": null,
+    "actions_immediates": [
+      "Poursuivre l'entretien courant de la parcelle (désherbage et surveillance).",
+      "Marquer ce plant s'il est vigoureux pour le prélèvement futur de boutures saines."
+    ],
+    "prevention": [
+      "Inspecter le champ chaque semaine pour détecter précocement tout symptôme.",
+      "Maintenir une bonne rotation culturale."
+    ],
+    "a_eviter": [
+      "Introduire des boutures d'origine douteuse dans la parcelle."
+    ],
+    "contact": "Agent de vulgarisation agricole de votre district",
+    "sources": [
+      "FAO — Bonnes pratiques agricoles pour la culture du manioc"
+    ]
+  }
+}
